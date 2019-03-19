@@ -1,7 +1,7 @@
 Note: All entities will have audit columns that auto update.  Implement IAuditedEntity (
 
 ## IAuditedEntity
-ID bigint
+* Id bigint
 * CreateTime datetime2
 * UpdateTime datetime2
 * CreateUser string(100)
