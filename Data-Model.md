@@ -1,9 +1,9 @@
 Note: All entities will have audit columns that auto update.  Implement IAuditedEntity (
 
 ## IAuditedEntity
-* Id bigint
-* CreateTime datetime2
-* UpdateTime datetime2
+* Id long
+* CreateTime datetime
+* UpdateTime datetime
 * CreateUser string(100)
 * UpdateUser string(100)
 
@@ -15,6 +15,7 @@ Note: All entities will have audit columns that auto update.  Implement IAudited
 * Name string(100)
 * Description string(512)
 * CocktailId long
+* Instruction string(4000)
 
 ## RecipeIngredient
 * RecipeId long
