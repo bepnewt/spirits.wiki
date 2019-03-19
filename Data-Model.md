@@ -20,9 +20,13 @@ Note: All entities will have audit columns that auto update and implement IAudit
 ## RecipeIngredient
 * RecipeId long
 * Ingredient long
-* MeasureType long
+* MeasureTypeId long
 * MeasureAmount decimal
 
 ## Ingredient
 * Name string(100)
 * Description string(512)
+
+## MeasureType
+* Name
+* Abbreviation
