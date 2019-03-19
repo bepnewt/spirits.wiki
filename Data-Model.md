@@ -14,4 +14,15 @@ ID bigint
 ## Recipe
 * Name string(100)
 * Description string(512)
+* CocktailId long
 
+## RecipeIngredient
+* RecipeId long
+* Ingredient long
+* MeasureType long
+* MeasureAmount decimal
+
+## Ingredient
+* Name string(100)
+* Description string(512)
+* MeasureId long
