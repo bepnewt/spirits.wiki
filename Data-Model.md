@@ -25,4 +25,3 @@ ID bigint
 ## Ingredient
 * Name string(100)
 * Description string(512)
-* MeasureId long
