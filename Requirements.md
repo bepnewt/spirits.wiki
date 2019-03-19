@@ -18,6 +18,5 @@
 * Stuff here
 
 # UI
-## Stuff Here
 * Stuff here
 
