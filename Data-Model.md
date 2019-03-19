@@ -1,4 +1,4 @@
-Note: All entities will have audit columns that auto update.  Implement IAuditedEntity
+Note: All entities will have audit columns that auto update and implement IAuditedEntity.
 
 ## IAuditedEntity
 * Id long
