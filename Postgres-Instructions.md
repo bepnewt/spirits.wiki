@@ -21,4 +21,11 @@ docker exec -it pg-spirits psql -h localhost -p 5432 -U postgres
         `1`
 `(1 row)`
 
-### type \q and press enter to exit
+_type \q and press enter to exit_
+
+***
+
+Current issues:
+
+1. Figure out how to connect to the container from the host.  You should be able to connect from localhost:5432.
+1. Add a local windows volume that holds the postgres database files so they can persist outside of the container.
