@@ -12,13 +12,13 @@ docker exec -it pg-spirits psql -h localhost -p 5432 -U postgres
 
 ### Test that the database works
 
-psql (11.2 (Debian 11.2-1.pgdg90+1))
-Type "help" for help.
+`psql (11.2 (Debian 11.2-1.pgdg90+1))`
+`Type "help" for help.`
 
-postgres=# SELECT 1;
- ?column?
-----------
-        1
-(1 row)
+`postgres=# SELECT 1;`
+ `?column?`
+`----------`
+        `1`
+`(1 row)`
 
 ### type \q and press enter to exit
