@@ -28,7 +28,7 @@ _type \q and press enter to exit_
 ### Optional
 
 ### Download a PostgreSQL Client
-[https://wiki.postgresql.org/wiki/PostgreSQL_Clients](https://wiki.postgresql.org/wiki/PostgreSQL_Clients)
+[https://wiki.postgresql.org/wiki/PostgreSQL_Clients](https://wiki.postgresql.org/wiki/PostgreSQL_Clients)  I'm looking at using [pgadmin](https://www.pgadmin.org/) or [dbForge](https://www.devart.com/dbforge/postgresql/studio/)
 
 ***
 
