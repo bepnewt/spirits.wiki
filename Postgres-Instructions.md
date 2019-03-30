@@ -1,10 +1,12 @@
-### Install docker community edition
+# Install docker community edition
 https://hub.docker.com/editions/community/docker-ce-desktop-windows
+
+# Run the following commands from the command line
 
 ### Install postgres version 11.2
 docker pull postgres:11.2
 
-### start postgres
+### Start postgres
 docker run --rm --name pg-spirits -e POSTGRES_PASSWORD=docker -d -p 5432:5432 postgres
 
 ### Connect to container and run psql
@@ -23,9 +25,14 @@ docker exec -it pg-spirits psql -h localhost -p 5432 -U postgres
 
 _type \q and press enter to exit_
 
+### Optional
+
+### Download a PostgreSQL Client
+[https://wiki.postgresql.org/wiki/PostgreSQL_Clients](https://wiki.postgresql.org/wiki/PostgreSQL_Clients)
+
 ***
 
 Current issues:
 
-1. Figure out how to connect to the container from the host.  You should be able to connect from localhost:5432.
+1. Figure out how to connect to the container from the host.  You should be able to connect from localhost:5432.  This may be fixed now but I haven't tested.
 1. Add a local windows volume that holds the postgres database files so they can persist outside of the container.
