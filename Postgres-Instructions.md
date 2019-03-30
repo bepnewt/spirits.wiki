@@ -1,5 +1,5 @@
 ### Install docker community edition
-open up powershell or command prompt and enter the following commands
+https://hub.docker.com/editions/community/docker-ce-desktop-windows
 
 ### Install postgres version 11.2
 docker pull postgres:11.2
